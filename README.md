@@ -1,7 +1,8 @@
-Software engineer in Frankfurt am Main. I make native Mac and iPhone apps, and MCP servers.
+### Hi, I'm Lovre
 
-Right now I'm getting **Editorio**, my Markdown and code editor for the Mac, ready to open source. The code will be here soon.
+Software engineer in Frankfurt am Main. I build native Mac and iPhone apps, and MCP servers that connect AI to real data.
 
-Other apps: [Valutorio](https://valutorio.com), Equilibrio, Shotorio and Skenner.
+- Building **Editorio** in the open, a native Markdown and code editor for the Mac
+- Also shipped: [Valutorio](https://valutorio.com), Equilibrio, Shotorio and Skenner
 
-[lovre.crncevic.org](https://lovre.crncevic.org) · [lovre@crncevic.org](mailto:lovre@crncevic.org)
+<a href="https://lovre.crncevic.org"><img src="https://skillicons.dev/icons?i=swift,rust,py,ts,aws,docker,cloudflare&theme=dark" alt="Swift, Rust, Python, TypeScript, AWS, Docker, Cloudflare"></a>
