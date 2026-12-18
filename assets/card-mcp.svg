@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="340" viewBox="0 0 600 340" role="img" aria-label="MCP server: 10 tools, 79 actions, about $1.50 a month. Gives AI assistants controlled access to email, calendar, notes, documents and web research. Serverless."><style>
+.sans{font-family:'General Sans',-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Inter,Helvetica,Arial,sans-serif} .mono{font-family:'Geist Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.cream{fill:#ede8e1} .muted{fill:#8a857e} .dim{fill:#5c5853} .orange{fill:#e8673a}
+@keyframes blink{50%{opacity:0}} .blink{animation:blink 1.1s steps(1) infinite}
+@keyframes ring{0%{r:7;opacity:.9}100%{r:16;opacity:0}} .ring{animation:ring 2s ease-out infinite}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+    <rect x=".5" y=".5" width="599" height="339" rx="22" fill="#0f0e0d" stroke="#2a2826"/>
+    <rect x="36" y="34" width="60" height="60" rx="14" fill="#1f1d1b" stroke="#2a2826"/><text x="66.0" y="72" font-size="25" class="mono orange" text-anchor="middle">›_</text>
+    <text x="114" y="62" font-size="25" class="sans cream" font-weight="600" letter-spacing="-.5">MCP server</text>
+    <text x="114" y="86" font-size="13.5" class="mono muted">personal · aws lambda</text>
+    <rect x="368" y="44" width="196" height="28" rx="14" fill="none" stroke="#2a2826"/>
+    <text x="466" y="63" font-size="13" class="mono muted" text-anchor="middle">daily since may 2026</text>
+    <text x="36" y="134" font-size="13" class="mono orange">// result</text>
+    <text x="36" y="158" font-size="23" class="sans cream" font-weight="500" letter-spacing="-.3">10 tools, 79 actions, about $1.50 a month.</text>
+    <text x="36" y="200" font-size="15.5" class="sans muted" >Gives AI assistants controlled access to email, calendar, notes,</text><text x="36" y="222" font-size="15.5" class="sans muted" >documents and web research. Serverless.</text>
+    <line x1="36" y1="284" x2="564" y2="284" stroke="#2a2826"/>
+    <text x="36" y="314" font-size="13" class="mono dim">stack <tspan class="muted">Python · FastMCP · Lambda</tspan></text>
+    <text x="564" y="314" font-size="13" class="mono dim" text-anchor="end">code: private</text>
+    </svg>
